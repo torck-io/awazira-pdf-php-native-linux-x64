@@ -1,0 +1,29 @@
+{
+    "name": "torck/awazira-pdf-native-linux-x64",
+    "description": "The native library of Awazira.PDF for PHP on linux-x64. Install it next to torck/awazira-pdf.",
+    "type": "library",
+    "version": "1.0.0",
+    "keywords": [
+        "pdf",
+        "ffi",
+        "linux-x64"
+    ],
+    "homepage": "https://awazira.com",
+    "license": "LicenseRef-Awazira-PDF",
+    "authors": [
+        {
+            "name": "torck",
+            "homepage": "https://torck.io"
+        }
+    ],
+    "require": {
+        "torck/awazira-pdf": "1.0.0"
+    },
+    "extra": {
+        "awazira-pdf": {
+            "abi": 1,
+            "platform": "linux-x64",
+            "engine-license": "LicenseRef-Awazira-PDF"
+        }
+    }
+}
